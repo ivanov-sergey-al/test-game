@@ -1,0 +1,14 @@
+{
+    "name": "sergey/test-game",
+    "autoload": {
+        "psr-4": {
+            "": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Sergey"
+        }
+    ],
+    "require": {}
+}
